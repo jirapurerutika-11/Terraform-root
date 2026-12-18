@@ -9,7 +9,7 @@ terraform {
   }
 
   backend "s3" {
-    bucket         = "terraform-aws-infrastructure-state-gauri"
+    bucket         = "terraform-aws-infrastructure-state-rutika"
     region         = "us-east-1"
     key            = "terraform-root/terraform.tfstate"
     encrypt        = true
