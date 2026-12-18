@@ -1,4 +1,4 @@
-# Terraform-root
+# Terraform-Root
 
 Root Terraform configuration that consumes all infrastructure modules from separate repos.
 
@@ -6,10 +6,10 @@ Root Terraform configuration that consumes all infrastructure modules from separ
 
 | Repo | Purpose |
 |------|---------|
-| [terraform-module-vpc](https://github.com/<your-org>/terraform-module-vpc) | Creates an AWS VPC |
-| [terraform-module-subnet](https://github.com/<your-org>/terraform-module-subnet) | Creates subnets inside a VPC |
-| [terraform-module-ec2](https://github.com/<your-org>/terraform-module-ec2) | Creates EC2 instances + Security Groups |
-| [terraform-module-s3](https://github.com/<your-org>/terraform-module-s3) | Creates S3 bucket with encryption & versioning |
+| [Terraform-Module-VPC-Structure](https://github.com/<your-org>/Terraform-Module-VPC-Structure) | Creates an AWS VPC |
+| [Terraform-Module-Subnet](https://github.com/<your-org>/Terraform-Module-Subnet) | Creates subnets inside a VPC |
+| [Terraform-Module-EC2](https://github.com/<your-org>/Terraform-Module-EC2) | Creates EC2 instances + Security Groups |
+| [Terraform-Module-S3](https://github.com/<your-org>/Terraform-Module-S3) | Creates S3 bucket with encryption & versioning |
 | **terraform-root** (this repo) | Wires all modules together per environment |
 
 ## Usage
