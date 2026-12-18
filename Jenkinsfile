@@ -25,7 +25,7 @@ stages {
         steps {
             checkout scmGit(
                 branches: [[name: "*/${params.BRANCH}"]],
-                userRemoteConfigs: [[url: 'https://github.com/chiddarwargauri/terraform-root.git']]
+                userRemoteConfigs: [[url: 'https://github.com/jirapurerutika-11/Terraform-root.git']]
             )
         }
     }
