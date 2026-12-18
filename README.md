@@ -1,4 +1,4 @@
-# terraform-root
+# Terraform-root
 
 Root Terraform configuration that consumes all infrastructure modules from separate repos.
 
